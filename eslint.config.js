@@ -1,4 +1,5 @@
 import js from '@eslint/js';
+import globals from 'globals';
 
 export default [
   { ignores: ['**/dist', '**/node_modules', '**/.vite'] },
@@ -9,9 +10,9 @@ export default [
       ecmaVersion: 2022,
       sourceType: 'module',
       globals: {
-        browser: true,
-        es2022: true,
-        node: true,
+        ...globals.browser,
+        ...globals.es2022,
+        ...globals.node,
       },
     },
     rules: {

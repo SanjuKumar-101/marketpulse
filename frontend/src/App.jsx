@@ -5,22 +5,22 @@ import { Login } from './pages/Login';
 import { Register } from './pages/Register';
 import { DashboardOverview } from './pages/DashboardOverview';
 import { Companies } from './pages/Companies';
+import { Contacts } from './pages/Contacts';
+import { IntentScores } from './pages/IntentScores';
+import { Deals } from './pages/Deals';
+import { Pipeline } from './pages/Pipeline';
+import { Campaigns } from './pages/Campaigns';
+import { Activities } from './pages/Activities';
+import { Tasks } from './pages/Tasks';
+import { Notifications } from './pages/Notifications';
+import { Integrations } from './pages/Integrations';
+import { Users } from './pages/Users';
+import { Settings } from './pages/Settings';
+import { Profile } from './pages/Profile';
 
 const DashboardSales = () => <div className="card"><div className="card-body"><h2 className="text-xl font-bold">Sales Dashboard</h2><p className="text-gray-500">Coming soon...</p></div></div>;
 const DashboardMarketing = () => <div className="card"><div className="card-body"><h2 className="text-xl font-bold">Marketing Dashboard</h2><p className="text-gray-500">Coming soon...</p></div></div>;
 const DashboardIntent = () => <div className="card"><div className="card-body"><h2 className="text-xl font-bold">Intent Intelligence</h2><p className="text-gray-500">Coming soon...</p></div></div>;
-
-const Contacts = () => <div className="card"><div className="card-body"><h2 className="text-xl font-bold">Contacts</h2><p className="text-gray-500">Coming soon...</p></div></div>;
-const IntentScores = () => <div className="card"><div className="card-body"><h2 className="text-xl font-bold">Intent Scores</h2><p className="text-gray-500">Coming soon...</p></div></div>;
-const Deals = () => <div className="card"><div className="card-body"><h2 className="text-xl font-bold">Deals</h2><p className="text-gray-500">Coming soon...</p></div></div>;
-const Campaigns = () => <div className="card"><div className="card-body"><h2 className="text-xl font-bold">Campaigns</h2><p className="text-gray-500">Coming soon...</p></div></div>;
-const Activities = () => <div className="card"><div className="card-body"><h2 className="text-xl font-bold">Activities</h2><p className="text-gray-500">Coming soon...</p></div></div>;
-const Tasks = () => <div className="card"><div className="card-body"><h2 className="text-xl font-bold">Tasks</h2><p className="text-gray-500">Coming soon...</p></div></div>;
-const Notifications = () => <div className="card"><div className="card-body"><h2 className="text-xl font-bold">Notifications</h2><p className="text-gray-500">Coming soon...</p></div></div>;
-const Integrations = () => <div className="card"><div className="card-body"><h2 className="text-xl font-bold">Integrations</h2><p className="text-gray-500">Coming soon...</p></div></div>;
-const Users = () => <div className="card"><div className="card-body"><h2 className="text-xl font-bold">Users</h2><p className="text-gray-500">Coming soon...</p></div></div>;
-const Settings = () => <div className="card"><div className="card-body"><h2 className="text-xl font-bold">Settings</h2><p className="text-gray-500">Coming soon...</p></div></div>;
-const Profile = () => <div className="card"><div className="card-body"><h2 className="text-xl font-bold">Profile</h2><p className="text-gray-500">Coming soon...</p></div></div>;
 const Unauthorized = () => <div className="min-h-screen flex items-center justify-center"><div className="text-center"><h1 className="text-4xl font-bold text-danger-600">403</h1><p className="text-gray-600 mt-4">Unauthorized Access</p></div></div>;
 
 function App() {
@@ -45,6 +45,7 @@ function App() {
         <Route path="/contacts" element={<Contacts />} />
         <Route path="/intent-scores" element={<IntentScores />} />
         <Route path="/deals" element={<Deals />} />
+<Route path="/deals/pipeline" element={<Pipeline />} />
         <Route path="/campaigns" element={<Campaigns />} />
         <Route path="/activities" element={<Activities />} />
         <Route path="/tasks" element={<Tasks />} />

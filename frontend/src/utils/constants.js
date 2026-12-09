@@ -270,3 +270,45 @@ export const DATE_FORMATS = {
   INPUT_TIME: 'yyyy-MM-ddTHH:mm',
   ISO: "yyyy-MM-dd'T'HH:mm:ss.SSSxxx",
 };
+
+export const NOTIFICATION_CHANNELS = [
+  { value: 'in_app', label: 'In-App' },
+  { value: 'email', label: 'Email' },
+  { value: 'push', label: 'Push' },
+  { value: 'sms', label: 'SMS' },
+];
+
+export const INTEGRATION_STATUSES = [
+  { value: 'active', label: 'Active' },
+  { value: 'inactive', label: 'Inactive' },
+  { value: 'pending', label: 'Pending Setup' },
+  { value: 'error', label: 'Error' },
+  { value: 'testing', label: 'Testing' },
+];
+
+export const ROLE_PERMISSIONS = {
+  admin: ['*'],
+  sales_manager: [
+    'companies:*', 'contacts:*', 'deals:*', 'pipeline:*', 'activities:*',
+    'intent_scores:*', 'tasks:*', 'campaigns:*', 'reports:*', 'notifications:*',
+    'users:read', 'users:update', 'settings:read', 'settings:update',
+  ],
+  marketing_manager: [
+    'companies:read', 'contacts:*', 'activities:*', 'intent_scores:*',
+    'campaigns:*', 'reports:*', 'notifications:*', 'settings:read',
+  ],
+  sales_rep: [
+    'companies:read', 'contacts:read', 'contacts:create', 'contacts:update',
+    'deals:*', 'pipeline:*', 'activities:read', 'intent_scores:read',
+    'tasks:*', 'notifications:*', 'settings:read',
+  ],
+  marketing_analyst: [
+    'companies:read', 'contacts:read', 'activities:*', 'intent_scores:*',
+    'campaigns:read', 'reports:read', 'notifications:*', 'settings:read',
+  ],
+  viewer: [
+    'companies:read', 'contacts:read', 'deals:read', 'activities:read',
+    'intent_scores:read', 'campaigns:read', 'reports:read', 'notifications:read',
+    'settings:read',
+  ],
+};
