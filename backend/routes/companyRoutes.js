@@ -25,7 +25,7 @@ router.get('/:id/stats', validateObjectId(), getCompanyStats);
 
 router.post('/', authorize('admin', 'sales_manager', 'marketing_manager', 'sales_rep'), [
   body('name').trim().notEmpty().withMessage('Company name is required'),
-  body('domain').optional().isDomain().withMessage('Valid domain required'),
+  body('domain').optional().matches(/^[a-zA-Z0-9][a-zA-Z0-9-]{1,61}[a-zA-Z0-9](?:\.[a-zA-Z]{2,})+$/).withMessage('Valid domain required'),
   body('industry').optional().isIn([
     'jewellery_manufacturing',
     'jewellery_wholesale',
