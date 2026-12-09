@@ -1,0 +1,31 @@
+{
+  "name": "marketpulse",
+  "version": "1.0.0",
+  "description": "MarketPulse - AI-powered B2B Sales & Marketing Intelligence SaaS Platform",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend",
+    "demo-erp-site"
+  ],
+  "scripts": {
+    "install:all": "npm install --workspaces",
+    "dev:backend": "npm run dev --workspace=backend",
+    "dev:frontend": "npm run dev --workspace=frontend",
+    "dev:demo": "npm run dev --workspace=demo-erp-site",
+    "dev": "concurrently \"npm:dev:backend\" \"npm:dev:frontend\" \"npm:dev:demo\"",
+    "build:backend": "npm run build --workspace=backend",
+    "build:frontend": "npm run build --workspace=frontend",
+    "build:demo": "npm run build --workspace=demo-erp-site",
+    "build": "npm run build:backend && npm run build:frontend && npm run build:demo",
+    "seed": "npm run seed --workspace=backend",
+    "start": "npm run start --workspace=backend",
+    "lint": "npm run lint --workspaces"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
